@@ -18,7 +18,7 @@ export const metadata = createPageMetadata({ title: 'Residential home lifts', de
 export default function HomeLiftsPage() {
   return (
     <>
-      <PageHero eyebrow="Home mobility, reimagined" title={<>Movement that<br />belongs at home.</>} description="A residential lift can make every level feel closer. AUREL brings planning, engineering and interior design together from the very first conversation." image={images.staircaseLift.src} alt="Glass lift set naturally alongside a sculptural oak staircase" breadcrumbs={[{ label: 'Home lifts' }]}>
+      <PageHero eyebrow="Home mobility, reimagined" title={<>Movement that<br />belongs at home.</>} description="A residential lift can make every level feel closer. ELESTEPS brings planning, engineering and interior design together from the very first conversation." image={images.staircaseLift.src} alt="Glass lift set naturally alongside a sculptural oak staircase" breadcrumbs={[{ label: 'Home lifts' }]}>
         <ButtonLink href="/contact">Plan a conversation</ButtonLink>
         <ButtonLink href="/models" variant="outline">Explore models</ButtonLink>
       </PageHero>

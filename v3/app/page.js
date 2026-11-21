@@ -37,7 +37,7 @@ export default function HomePage() {
     <>
       <HomeHero />
 
-      <section aria-label="AUREL approach" className="border-b border-[#e4e0d7] bg-[#fbfaf7]">
+      <section aria-label="ELESTEPS approach" className="border-b border-[#e4e0d7] bg-[#fbfaf7]">
         <div className="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-5 gap-y-8 px-5 py-10 sm:px-8 md:grid-cols-4 md:gap-8 md:px-12 md:py-12 lg:px-16">
           {stats.map((stat) => <StatCounter key={stat.label} value={stat.value} suffix={stat.suffix} label={stat.label} />)}
         </div>
@@ -65,7 +65,7 @@ export default function HomePage() {
       <section className="bg-[#f7f5ef] py-20 md:py-28 lg:py-32">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16">
           <div className="mb-10 flex flex-col gap-7 md:mb-14 md:flex-row md:items-end md:justify-between">
-            <SectionHeading eyebrow="AUREL collections" title={<>Find your perfect<br className="hidden md:block" /> home lift.</>} description="Four thoughtful starting points. One considered process to find the right fit for your home." />
+            <SectionHeading eyebrow="ELESTEPS collection" title={<>Find your perfect<br className="hidden md:block" /> home lift.</>} description="Choose between ELORA and AMORA through a considered process for your home." />
             <Link href="/models" className="group mb-1 inline-flex shrink-0 items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne">View all models <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" /></Link>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
@@ -98,7 +98,7 @@ export default function HomePage() {
             </div>
           </div>
           <div>
-            <SectionHeading eyebrow="Intelligent engineering" title={<>Thoughtful in every<br className="hidden md:block" /> movement.</>} description="AUREL begins with the experience you want. Drive, controls, motion and maintenance are then considered together for the selected configuration." />
+            <SectionHeading eyebrow="Intelligent engineering" title={<>Thoughtful in every<br className="hidden md:block" /> movement.</>} description="ELESTEPS begins with the experience you want. Drive, controls, motion and maintenance are then considered together for the selected configuration." />
             <div className="mt-9 space-y-4">
               {technologyFeatures.map((feature) => <div key={feature.title} className="flex gap-4 border-b border-[#e0dcd2] pb-4 last:border-0"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#d1c7b6] text-[#8d7958]"><Icon name={feature.icon} size={16} strokeWidth={1.3} /></span><div><h3 className="text-[12px] font-medium uppercase tracking-[0.1em] text-ink">{feature.title}</h3><p className="mt-1.5 text-[12px] leading-5 text-muted">{feature.text}</p></div></div>)}
             </div>
@@ -149,7 +149,7 @@ export default function HomePage() {
       <section className="bg-[#f7f5ef] py-20 md:py-28 lg:py-32">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16">
           <div className="mb-9 flex flex-col gap-6 md:mb-12 md:flex-row md:items-end md:justify-between">
-            <SectionHeading eyebrow="AUREL in the home" title={<>Made for<br />beautiful spaces.</>} description="A home lift is at its best when it feels less like an addition and more like it has always belonged. Illustrative concept imagery—not completed customer installations." />
+            <SectionHeading eyebrow="ELESTEPS in the home" title={<>Made for<br />beautiful spaces.</>} description="A home lift is at its best when it feels less like an addition and more like it has always belonged. Illustrative concept imagery—not completed customer installations." />
             <Link href="/projects" className="group inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-ink">View project stories <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" /></Link>
           </div>
           <ProjectGallery projects={projects.slice(0, 4)} filters={['All', 'Villa', 'Duplex', 'Apartment', 'Modern', 'Classic']} linkCards={false} />

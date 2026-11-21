@@ -1,11 +1,10 @@
-export default function ComparisonTable({ rows }) {
-  const columns = ['Compact home lift', 'Premium glass lift', 'Luxury villa lift'];
+export default function ComparisonTable({ rows, columns = ['ELESTEPS ELORA', 'ELESTEPS AMORA'] }) {
   return (
     <>
       <div className="hidden overflow-hidden rounded-[1.5rem] border border-[#dedad1] bg-white/65 md:block">
         <div className="overflow-x-auto">
           <table className="w-full min-w-[760px] border-collapse text-left">
-            <caption className="sr-only">Comparison of three home lift design directions. Specifications are indicative placeholders pending engineering review.</caption>
+            <caption className="sr-only">Comparison of ELESTEPS ELORA and ELESTEPS AMORA. Specifications are indicative placeholders pending engineering review.</caption>
             <thead>
               <tr className="bg-[#eeece5]">
                 <th scope="col" className="w-[20%] px-6 py-5 text-[9px] font-medium uppercase tracking-[0.16em] text-muted">At a glance</th>

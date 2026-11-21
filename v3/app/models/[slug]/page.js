@@ -30,8 +30,8 @@ export async function generateMetadata({ params }) {
     title: `${product.name} ${product.cardTitle}`,
     description: product.description,
     alternates: { canonical: `/models/${product.slug}` },
-    openGraph: { title: `${product.name} | AUREL Home Lifts`, description: product.description, url: `/models/${product.slug}`, images: [product.image] },
-    twitter: { card: 'summary_large_image', title: `${product.name} | AUREL Home Lifts`, description: product.description, images: [product.image] }
+    openGraph: { title: `${product.name} | ELESTEPS Home Elevators`, description: product.description, url: `/models/${product.slug}`, images: [product.image] },
+    twitter: { card: 'summary_large_image', title: `${product.name} | ELESTEPS Home Elevators`, description: product.description, images: [product.image] }
   };
 }
 
@@ -46,7 +46,7 @@ export default async function ProductDetailPage({ params }) {
     name: `${product.name} ${product.cardTitle}`,
     description: product.description,
     image: [`${siteConfig.origin}${product.image}`],
-    brand: { '@type': 'Brand', name: 'AUREL' },
+    brand: { '@type': 'Brand', name: 'ELESTEPS' },
     category: 'Residential home lift',
     additionalProperty: Object.entries(product.specifications).map(([name, value]) => ({ '@type': 'PropertyValue', name, value }))
   };
@@ -76,7 +76,7 @@ export default async function ProductDetailPage({ params }) {
           <div className="relative -mx-5 aspect-[1.1/1] overflow-hidden sm:-mx-8 md:-mx-12 lg:mx-0 lg:aspect-[0.93/1] lg:min-h-[670px]">
             <Image src={product.image} alt={product.imageAlt} fill priority sizes="(max-width: 1024px) 100vw, 58vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#252620]/20 via-transparent to-transparent" />
-            <div className="absolute bottom-5 left-5 rounded-xl border border-white/70 bg-white/80 px-4 py-3 backdrop-blur sm:bottom-8 sm:left-8"><p className="text-[8px] uppercase tracking-[0.16em] text-[#8a7657]">Design direction</p><p className="mt-1 font-serif text-[17px] text-ink">{product.name} / AUREL</p></div>
+            <div className="absolute bottom-5 left-5 rounded-xl border border-white/70 bg-white/80 px-4 py-3 backdrop-blur sm:bottom-8 sm:left-8"><p className="text-[8px] uppercase tracking-[0.16em] text-[#8a7657]">Design direction</p><p className="mt-1 font-serif text-[17px] text-ink">{product.name} / ELESTEPS</p></div>
           </div>
         </div>
       </section>
@@ -109,7 +109,7 @@ export default async function ProductDetailPage({ params }) {
 
       <section className="bg-[#e9ede7] py-20 md:py-28"><div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-9 grid gap-7 lg:grid-cols-[0.82fr_1.18fr] lg:items-end"><SectionHeading eyebrow="Applications" title={<>A thoughtful fit<br />for your kind of home.</>} description={product.bestFor} /><p className="max-w-xl text-[12px] leading-6 text-muted lg:justify-self-end">These are possible design contexts, not a guarantee of suitability. A site and engineering review determines what can be achieved.</p></div><div className="grid gap-3 sm:grid-cols-3">{product.applications.map((application, index) => <article key={application} className="rounded-[1.2rem] border border-[#d7ded5] bg-[#f5f6f2]/80 p-5"><p className="font-serif text-[22px] text-[#9b8967]">0{index + 1}</p><h3 className="mt-4 font-serif text-[22px] text-ink">{application}</h3><p className="mt-2 text-[11px] leading-5 text-muted">Considered against the home's structure, routes and everyday use.</p></article>)}</div></div></section>
 
-      <section className="bg-[#f0eee8] py-20 md:py-28"><div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"><SectionHeading eyebrow="Still exploring?" title={<>One good fit leads<br />to another.</>} description="Compare other AUREL design directions to see which conversation feels right for your home." /><Link href="/models" className="group inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-ink">All models <ArrowUpRight size={14} className="transition-transform group-hover:translate-x-1" /></Link></div><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{related.map((item, index) => <ProductCard key={item.slug} product={item} index={index} compact />)}</div></div></section>
+      <section className="bg-[#f0eee8] py-20 md:py-28"><div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"><SectionHeading eyebrow="Still exploring?" title={<>One good fit leads<br />to another.</>} description="Compare the ELESTEPS models to see which conversation feels right for your home." /><Link href="/models" className="group inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-ink">All models <ArrowUpRight size={14} className="transition-transform group-hover:translate-x-1" /></Link></div><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{related.map((item, index) => <ProductCard key={item.slug} product={item} index={index} compact />)}</div></div></section>
 
       <FAQSection title={`${product.name} questions`} />
       <CTASection title={`Imagine ${product.name} in your home.`} description="Tell us about your space and what you would like a lift to make possible." image={product.image} />

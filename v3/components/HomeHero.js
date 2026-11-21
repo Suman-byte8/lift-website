@@ -42,7 +42,7 @@ export default function HomeHero() {
           className="absolute bottom-9 right-5 hidden w-[238px] rounded-[1.2rem] border border-white/70 bg-[#fbfaf6]/85 p-4 shadow-soft backdrop-blur-md sm:block md:bottom-12 md:right-12 lg:right-16"
         >
           <div className="flex items-start justify-between gap-3"><div><p className="text-[8px] uppercase tracking-[0.19em] text-[#8b7657]">A considered detail</p><p className="mt-2 font-serif text-[20px] leading-tight text-ink">Architecture, in motion.</p></div><MoveUpRight size={16} strokeWidth={1.3} className="mt-1 text-[#8b7657]" /></div>
-          <div className="mt-4 border-t border-[#ddd8cd] pt-3 text-[9px] uppercase leading-4 tracking-[0.12em] text-muted">AUREL <span className="px-1.5 text-[#b39b73]">/</span> Home collection</div>
+          <div className="mt-4 border-t border-[#ddd8cd] pt-3 text-[9px] uppercase leading-4 tracking-[0.12em] text-muted">ELESTEPS <span className="px-1.5 text-[#b39b73]">/</span> ELORA + AMORA</div>
         </motion.div>
         <Link href="/projects" className="absolute bottom-5 right-5 inline-flex items-center gap-2 text-[8px] uppercase tracking-[0.16em] text-[#6f7068] sm:hidden">See the collection <MoveUpRight size={12} /></Link>
       </div>

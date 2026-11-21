@@ -6,7 +6,7 @@ export default function TechnicalCallout({ src, alt, callouts = [], aspect = 'as
     <div className={`relative overflow-hidden rounded-[1.6rem] border border-[#dedad1] bg-[#e6e8e2] ${aspect}`}>
       <Image src={src} alt={alt} fill sizes="(max-width: 768px) 100vw, 55vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#20211e]/30 via-transparent to-transparent" />
-      <div className="absolute left-4 top-4 rounded-full border border-white/65 bg-white/75 px-3 py-2 text-[8px] uppercase tracking-[0.16em] text-[#67675f] backdrop-blur-sm sm:left-6 sm:top-6">AUREL · Design study</div>
+      <div className="absolute left-4 top-4 rounded-full border border-white/65 bg-white/75 px-3 py-2 text-[8px] uppercase tracking-[0.16em] text-[#67675f] backdrop-blur-sm sm:left-6 sm:top-6">ELESTEPS · Design study</div>
       {callouts.map((callout) => (
         <div key={callout.label} className={`absolute hidden items-center gap-2 sm:flex ${callout.position}`}>
           <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/80 bg-white/80 text-[#927b59] shadow-sm backdrop-blur"><Icon name={callout.icon} size={15} strokeWidth={1.3} /></span>

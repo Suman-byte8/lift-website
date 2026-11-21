@@ -1,17 +1,18 @@
 import Link from 'next/link';
 import { createPageMetadata } from '@/lib/seo';
 import { images } from '@/data/images';
-import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Clock3, Mail, MapPin, Phone, MessageCircle } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import ContactForm from '@/components/ContactForm';
 import SectionHeading from '@/components/SectionHeading';
 import CTASection from '@/components/CTASection';
 import { siteConfig } from '@/data/site';
 
-export const metadata = createPageMetadata({ title: 'Talk with an AUREL home lift specialist', description: 'Book a considered first conversation about your home, your priorities and the right residential lift direction.', path: '/contact', image: images.interiors.softLiving.src, imageAlt: images.interiors.softLiving.alt });
+export const metadata = createPageMetadata({ title: 'Talk with an ELESTEPS home lift specialist', description: 'Book a considered first conversation about ELESTEPS ELORA or ELESTEPS AMORA for your home.', path: '/contact', image: images.interiors.softLiving.src, imageAlt: images.interiors.softLiving.alt });
 
 const contactDetails = [
   { icon: Phone, label: 'Call the studio', value: siteConfig.phoneDisplay, href: `tel:${siteConfig.phoneLink}` },
+  { icon: MessageCircle, label: 'WhatsApp', value: siteConfig.whatsappDisplay, href: siteConfig.whatsappLink },
   { icon: Mail, label: 'Write to us', value: siteConfig.email, href: `mailto:${siteConfig.email}` },
   { icon: MapPin, label: 'Studio', value: siteConfig.office, href: null },
   { icon: Clock3, label: 'Conversation hours', value: siteConfig.hours, href: null }
@@ -38,10 +39,10 @@ export default function ContactPage() {
       </section>
       <section className="bg-[#e9ede7] py-16 md:py-20">
         <div className="mx-auto grid max-w-[1440px] gap-8 px-5 sm:px-8 md:grid-cols-[0.8fr_1.2fr] md:items-center md:px-12 lg:px-16">
-          <div><p className="text-[9px] uppercase tracking-[0.17em] text-[#8a7657]">Find our studio</p><h2 className="mt-3 font-serif text-[clamp(2rem,4vw,3.6rem)] leading-tight text-ink">A place for a good conversation.</h2><p className="mt-4 text-[12px] leading-6 text-muted">Office location and map details will be confirmed before publication.</p></div>
+          <div><p className="text-[9px] uppercase tracking-[0.17em] text-[#8a7657]">Find our office</p><h2 className="mt-3 font-serif text-[clamp(2rem,4vw,3.6rem)] leading-tight text-ink">A place for a good conversation.</h2><p className="mt-4 text-[12px] leading-6 text-muted">{siteConfig.office}</p></div>
           <div className="relative flex min-h-[280px] items-center justify-center overflow-hidden rounded-[1.5rem] border border-[#d6ddd3] bg-[radial-gradient(circle_at_50%_50%,_#f8f8f2_0%,_#e4e9e1_58%,_#dce3dc_100%)]">
             <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(to_right,_#b6c0b4_1px,_transparent_1px),_linear-gradient(to_bottom,_#b6c0b4_1px,_transparent_1px)] bg-[length:38px_38px] opacity-30" />
-            <div className="relative rounded-2xl border border-white/75 bg-white/75 px-6 py-5 text-center shadow-soft backdrop-blur"><MapPin size={22} strokeWidth={1.3} className="mx-auto text-[#9a815d]" /><p className="mt-3 text-[9px] uppercase tracking-[0.16em] text-[#8a7657]">AUREL Studio</p><p className="mt-1 font-serif text-[18px] text-ink">Map placeholder</p><p className="mt-2 max-w-[220px] text-[10px] leading-5 text-muted">Replace with verified office address and an accessible map embed.</p></div>
+            <div className="relative max-w-[320px] rounded-2xl border border-white/75 bg-white/75 px-6 py-5 text-center shadow-soft backdrop-blur"><MapPin size={22} strokeWidth={1.3} className="mx-auto text-[#9a815d]" /><p className="mt-3 text-[9px] uppercase tracking-[0.16em] text-[#8a7657]">ELESTEPS</p><p className="mt-2 text-[12px] leading-5 text-muted">{siteConfig.office}</p></div>
           </div>
         </div>
       </section>

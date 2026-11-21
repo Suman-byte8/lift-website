@@ -22,8 +22,8 @@ export async function generateMetadata({ params }) {
     title: `${project.title} — project study`,
     description: project.summary,
     alternates: { canonical: `/projects/${project.slug}` },
-    openGraph: { title: `${project.title} | AUREL Project Study`, description: project.summary, url: `/projects/${project.slug}`, images: [project.image] },
-    twitter: { card: 'summary_large_image', title: `${project.title} | AUREL`, description: project.summary, images: [project.image] }
+    openGraph: { title: `${project.title} | ELESTEPS Project Study`, description: project.summary, url: `/projects/${project.slug}`, images: [project.image] },
+    twitter: { card: 'summary_large_image', title: `${project.title} | ELESTEPS`, description: project.summary, images: [project.image] }
   };
 }
 
@@ -37,7 +37,7 @@ export default async function ProjectDetailPage({ params }) {
     name: project.title,
     description: project.summary,
     image: `${siteConfig.origin}${project.image}`,
-    creator: { '@type': 'Organization', name: 'AUREL Home Lifts' },
+    creator: { '@type': 'Organization', name: 'ELESTEPS Home Elevators' },
     genre: 'Illustrative residential design study'
   };
   const breadcrumbSchema = {

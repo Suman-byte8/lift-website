@@ -31,7 +31,7 @@ export async function POST(request) {
     if (message.length > 1600) return NextResponse.json({ message: 'Your note is a little too long.' }, { status: 400 });
 
     // Production integration point: forward this validated enquiry to a CRM or email service.
-    console.info('AUREL enquiry received', {
+    console.info('ELESTEPS enquiry received', {
       requestType,
       at: new Date().toISOString()
     });

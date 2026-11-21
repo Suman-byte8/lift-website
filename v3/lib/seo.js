@@ -11,13 +11,13 @@ export function createPageMetadata({ title, description, path, image = images.he
       locale: 'en_IN',
       siteName: siteConfig.name,
       url: path,
-      title: `${title} | AUREL Home Lifts`,
+      title: `${title} | ELESTEPS Home Elevators`,
       description,
       images: [{ url: image, width: 1376, height: 768, alt: imageAlt }]
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${title} | AUREL Home Lifts`,
+      title: `${title} | ELESTEPS Home Elevators`,
       description,
       images: [image]
     },

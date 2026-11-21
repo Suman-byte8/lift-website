@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Menu, X } from 'lucide-react';
 import { navigation } from '@/data/navigation';
@@ -10,12 +11,8 @@ import useSafeReducedMotion from '@/lib/useSafeReducedMotion';
 
 function BrandMark() {
   return (
-    <Link href="/" aria-label="AUREL Home Lifts, home" className="group inline-flex items-center gap-3 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne">
-      <span className="flex h-9 w-9 items-center justify-center border border-[#b7a27e] text-[18px] font-serif leading-none text-ink transition-transform duration-500 group-hover:rotate-45">A</span>
-      <span className="flex flex-col leading-none">
-        <span className="text-[15px] font-medium tracking-[0.24em]">AUREL</span>
-        <span className="mt-[5px] text-[7px] uppercase tracking-[0.23em] text-muted">Home lifts</span>
-      </span>
+    <Link href="/" aria-label="ELESTEPS Home Elevators, home" className="group inline-flex items-center gap-3 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne">
+      <Image src="/logo.png" alt="ELESTEPS Home Elevators" width={180} height={120} priority className="h-12 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80" />
     </Link>
   );
 }

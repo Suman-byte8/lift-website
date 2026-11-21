@@ -69,7 +69,7 @@ export default function ContactForm({ mode = 'consultation' }) {
         <textarea className={`${inputClass} min-h-[130px] resize-y py-3`} name="message" maxLength={1600} required={!isBrochure} placeholder={isBrochure ? 'Optional — tell us what you are researching.' : 'Share anything that would help us prepare for a useful conversation.'} />
       </label>
       <div className="flex flex-col gap-4 pt-1 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-sm text-[10px] leading-5 text-muted">By submitting, you agree that AUREL may use these details to respond to your enquiry. See our <a href="/privacy" className="underline decoration-[#c3b99f] underline-offset-2">privacy note</a>.</p>
+        <p className="max-w-sm text-[10px] leading-5 text-muted">By submitting, you agree that ELESTEPS may use these details to respond to your enquiry. See our <a href="/privacy" className="underline decoration-[#c3b99f] underline-offset-2">privacy note</a>.</p>
         <button type="submit" disabled={status === 'sending'} className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 rounded-full bg-ink px-6 text-[10px] uppercase tracking-[0.14em] text-ivory transition hover:bg-[#454741] disabled:cursor-wait disabled:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne">
           {status === 'sending' ? <>Sending <LoaderCircle size={15} className="animate-spin motion-reduce:animate-none" /></> : <>{isBrochure ? 'Request brochure' : 'Send enquiry'} <ArrowRight size={15} strokeWidth={1.5} className="transition-transform group-hover:translate-x-1" /></>}
         </button>

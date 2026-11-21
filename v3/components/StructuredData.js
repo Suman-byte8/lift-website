@@ -8,9 +8,9 @@ export default function StructuredData({ type = 'organization', data }) {
     schema = {
       '@context': 'https://schema.org',
       '@type': 'Organization',
-      name: 'AUREL Home Lifts',
+      name: 'ELESTEPS Home Elevators',
       url: origin,
-      logo: `${origin}/aurel-mark.svg`,
+      logo: `${origin}/logo.png`,
       description: 'A considered approach to residential home mobility, designed around the architecture of home.'
     };
   }
