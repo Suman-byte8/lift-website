@@ -11,6 +11,7 @@ import FeatureCard from '@/components/FeatureCard';
 import FAQAccordion from '@/components/FAQAccordion';
 import ButtonLink from '@/components/ButtonLink';
 import CTASection from '@/components/CTASection';
+import ModelVideos from '@/components/ModelVideos';
 import StructuredData from '@/components/StructuredData';
 import { Reveal } from '@/components/Reveal';
 import { products } from '@/data/products';
@@ -89,8 +90,10 @@ export default async function ProductDetailPage({ params }) {
       </section>
 
       <section className="bg-[#e9ede7] py-20 md:py-28">
-        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-10 grid gap-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end"><SectionHeading eyebrow="What shapes the experience" title={<>A considered set<br />of possibilities.</>} /><p className="max-w-xl text-[14px] leading-7 text-muted lg:justify-self-end">These are design intentions, not a final feature list. Every element is checked against the selected model, building and local requirements.</p></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{product.features.map((feature, index) => <FeatureCard key={feature} index={index} feature={{ icon: ['Layers3', 'Ruler', 'Settings2', 'House'][index % 4], title: feature, text: index === 0 ? product.bestFor : 'Final availability is confirmed in the project-specific proposal.' }} variant="soft" />)}</div></div>
+        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-10 grid gap-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end"><SectionHeading eyebrow="What shapes the experience" title={<>A considered set<br />of possibilities.</>} /><p className="max-w-xl text-[14px] leading-7 text-muted lg:justify-self-end">These are design intentions, not a final feature list. Every element is checked against the selected model, building and local requirements.</p></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{product.features.map((feature, index) => <FeatureCard key={feature.title} index={index} feature={{ icon: feature.icon, title: feature.title, text: index === 0 ? product.bestFor : 'Final availability is confirmed in the project-specific proposal.' }} variant="soft" />)}</div></div>
       </section>
+
+      <ModelVideos name={product.name} videos={product.videos} />
 
       <section className="bg-[#f7f5ef] py-20 md:py-28">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 md:px-12 lg:px-16"><div className="mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"><SectionHeading eyebrow="In the home" title={<>Form, light<br />and material.</>} description="A few visual references to help start a conversation about how this collection might live in your space." /><ButtonLink href="/contact" variant="outline">Plan a consultation</ButtonLink></div><div className="grid gap-4 md:grid-cols-3">{product.gallery.map((image, index) => <Reveal key={image} delay={index * 0.07} className={`relative overflow-hidden rounded-[1.35rem] ${index === 1 ? 'aspect-[0.92/1] md:mt-10' : 'aspect-[1.12/1]'}`}><Image src={image} alt={`${product.name} design inspiration ${index + 1}`} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 hover:scale-105 motion-reduce:transition-none motion-reduce:hover:scale-100" /></Reveal>)}</div></div>

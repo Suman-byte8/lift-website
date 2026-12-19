@@ -1,22 +1,22 @@
 import './globals.css';
 import { images } from '@/data/images';
-import localFont from 'next/font/local';
+import { Cormorant_Garamond, DM_Sans } from 'next/font/google';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ScrollProgress';
 import StructuredData from '@/components/StructuredData';
 import { siteConfig } from '@/data/site';
 
-const editorialFont = localFont({
-  src: './fonts/CORMORANT-GARAMOND.woff2',
+const editorialFont = Cormorant_Garamond({
+  subsets: ['latin'],
   variable: '--font-cormorant',
   weight: '400',
   display: 'swap'
 });
-const bodyFont = localFont({
-  src: './fonts/DM-SANS.woff2',
+const bodyFont = DM_Sans({
+  subsets: ['latin'],
   variable: '--font-dm-sans',
-  weight: '400 600',
+  weight: ['400', '600'],
   display: 'swap'
 });
 

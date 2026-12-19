@@ -32,9 +32,7 @@ export default function ProductCard({ product, index = 0, compact = false }) {
         </div>
         <p className="mt-4 min-h-[3.2rem] text-[13px] leading-6 text-muted">{product.description}</p>
         <dl className="mt-4 grid grid-cols-3 gap-3 border-y border-[#e2ded5] py-4">
-          <div><dt className="text-[8px] uppercase tracking-[0.13em] text-[#8a8a81]">Capacity</dt><dd className="mt-1 text-[10px] leading-4 text-[#4d4f49]">Project-specific</dd></div>
-          <div><dt className="text-[8px] uppercase tracking-[0.13em] text-[#8a8a81]">Travel</dt><dd className="mt-1 text-[10px] leading-4 text-[#4d4f49]">Home-planned</dd></div>
-          <div><dt className="text-[8px] uppercase tracking-[0.13em] text-[#8a8a81]">Stops</dt><dd className="mt-1 text-[10px] leading-4 text-[#4d4f49]">Layout-led</dd></div>
+          {(product.quickSpecs || []).map((spec) => <div key={spec.label}><dt className="text-[8px] uppercase tracking-[0.13em] text-[#8a8a81]">{spec.label}</dt><dd className="mt-1 text-[10px] leading-4 text-[#4d4f49]">{spec.value}</dd></div>)}
         </dl>
         <Link href={`/models/${product.slug}`} className="mt-5 inline-flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.14em] text-ink transition-colors hover:text-[#947c56] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne">
           Explore model <MoveRight size={15} strokeWidth={1.3} className="transition-transform group-hover:translate-x-1" />

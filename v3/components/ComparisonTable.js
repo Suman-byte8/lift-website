@@ -4,7 +4,7 @@ export default function ComparisonTable({ rows, columns = ['ELESTEPS ELORA', 'EL
       <div className="hidden overflow-hidden rounded-[1.5rem] border border-[#dedad1] bg-white/65 md:block">
         <div className="overflow-x-auto">
           <table className="w-full min-w-[760px] border-collapse text-left">
-            <caption className="sr-only">Comparison of ELESTEPS ELORA and ELESTEPS AMORA. Specifications are indicative placeholders pending engineering review.</caption>
+            <caption className="sr-only">Comparison of ELESTEPS ELORA and ELESTEPS AMORA specifications.</caption>
             <thead>
               <tr className="bg-[#eeece5]">
                 <th scope="col" className="w-[20%] px-6 py-5 text-[9px] font-medium uppercase tracking-[0.16em] text-muted">At a glance</th>
@@ -27,7 +27,7 @@ export default function ComparisonTable({ rows, columns = ['ELESTEPS ELORA', 'EL
           </article>
         ))}
       </div>
-      <p className="mt-4 text-[10px] leading-5 text-muted">Planning guide only. Capacities, dimensions, travel, stops and drive technology are not specified here; each item must be confirmed in the project design and replaced with approved product data before publication.</p>
+      <p className="mt-4 text-[10px] leading-5 text-muted">Standard model specifications. Final configuration is confirmed after a site and engineering review.</p>
     </>
   );
 }
