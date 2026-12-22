@@ -42,7 +42,9 @@ export const products = [
     applications: ['Villas', 'Duplex homes', 'Stair halls'],
     gallery: [images.liftDetail.src, images.hero.src, images.staircaseLift.src],
     videos: [
-      { src: 'https://res.cloudinary.com/u6essrxt/video/upload/v1797675206/elora.mp4', poster: 'https://res.cloudinary.com/u6essrxt/video/upload/so_1/v1797675206/elora.jpg', title: 'ELESTEPS ELORA in motion' }
+      { src: 'https://res.cloudinary.com/u6essrxt/video/upload/v1797675206/elora.mp4', poster: 'https://res.cloudinary.com/u6essrxt/video/upload/so_1/v1797675206/elora.jpg', title: 'ELESTEPS ELORA in motion' },
+      { src: 'https://res.cloudinary.com/u6essrxt/video/upload/v1797936293/Residential_home_elevator_advert__f1856dc0_1080p.mp4', poster: 'https://res.cloudinary.com/u6essrxt/video/upload/so_1/v1797936293/Residential_home_elevator_advert__f1856dc0_1080p.jpg', title: 'Residential home elevator advert' },
+      { src: 'https://res.cloudinary.com/u6essrxt/video/upload/v1797936281/Residential_home_elevator_advert__491ec839_1080p.mp4', poster: 'https://res.cloudinary.com/u6essrxt/video/upload/so_1/v1797936281/Residential_home_elevator_advert__491ec839_1080p.jpg', title: 'Residential home elevator advert' }
     ]
   },
   {

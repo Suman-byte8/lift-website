@@ -10,12 +10,12 @@ export default function ModelVideos({ name, videos = [] }) {
           title={<>See it<br />in motion.</>}
           description={`A closer look at ${name}: the cabin, the glass and the way it moves between floors.`}
         />
-        <div className={`grid gap-4 ${videos.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'mx-auto w-full max-w-[340px] lg:mx-0 lg:justify-self-end'}`}>
+        <div className={`grid gap-4 ${videos.length > 1 ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3' : 'mx-auto w-full max-w-[340px] lg:mx-0 lg:justify-self-end'}`}>
           {videos.map((video) => (
-            <figure key={video.src} className="mx-auto w-full max-w-[340px]">
+            <figure key={video.src} className="mx-auto w-full max-w-[280px]">
               <div className="overflow-hidden rounded-[1.5rem] border border-[#dfdbd2] bg-[#252620] shadow-card">
                 <video
-                  className="block aspect-[9/16] w-full bg-[#252620] object-cover"
+                  className="block aspect-[3/4] w-full bg-[#252620] object-cover"
                   src={video.src}
                   poster={video.poster}
                   controls
@@ -26,7 +26,7 @@ export default function ModelVideos({ name, videos = [] }) {
                   Your browser does not support embedded video. <a href={video.src}>Watch the video</a>.
                 </video>
               </div>
-              <figcaption className="mt-3 text-[10px] uppercase tracking-[0.14em] text-muted">{video.title}</figcaption>
+              <figcaption className="mt-2 text-[9px] uppercase tracking-[0.12em] text-muted">{video.title}</figcaption>
             </figure>
           ))}
         </div>
